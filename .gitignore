@@ -1,0 +1,24 @@
+/.venv
+/.vscode
+/archive (3).zip
+/archive (4).zip
+/archive (5).zip
+/archive (6).zip
+/archive (7).zip
+/bus.jpg
+/Cikarilanlar
+/egit.py
+/etiket_dogrula.py
+/etiket_kontrol_pil.py
+/fiftyone_incele.py
+/hazirla_ve_temizle.py
+/HEPSI_IMAGES
+/HEPSI_LABELS
+/runs
+/test.py
+/test_video.mp4
+/yangin.jpg.webp
+/yolo26n.pt
+/yolov8s.pt
+/YOLO_DATASET
+/yolo_dataset_bol.py
