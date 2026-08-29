@@ -18,8 +18,11 @@ while True:
             print("Liste şu an boş.")
         else:
             print("\nGörev Listeniz:")
+            toplam_gorv_sayısı=0;
             for sira, gorev in enumerate(gorevler, 1):
+                toplam_gorev_sayısı=1+toplam_gorev_sayısı
                 print(f"{sira}. {gorev}")
+            print("Toplam görev sayınız:"+toplam_gorev_sayısı)
     elif secim == "3":
         if len(gorevler) == 0:
             print("Silinecek görev yok.")
